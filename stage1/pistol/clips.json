@@ -1,0 +1,233 @@
+{
+ "fps": 24,
+ "timeNote": "time = seconds in the three.js AnimationClip (same as glTF key times). frame24 = Blender/source frame at 24 fps (time*24). Measured in three.js r188 from Slidder_919 / Magazine_924 positions relative to Weapon_922.",
+ "clips": {
+  "Equip": {
+   "duration": 1.25,
+   "loop": false,
+   "events": [
+    {
+     "event": "slide_back_start",
+     "time": 0.208,
+     "frame24": 5,
+     "note": "slide pulled 21.5 mm (rack/press)"
+    },
+    {
+     "event": "slide_forward",
+     "time": 0.7,
+     "frame24": 17,
+     "note": "slide returns 0.667-0.708 s: play slide-release sound"
+    }
+   ]
+  },
+  "Idle": {
+   "duration": 4.1667,
+   "loop": true,
+   "events": []
+  },
+  "Idle_2": {
+   "duration": 4.1667,
+   "loop": true,
+   "events": []
+  },
+  "Walk": {
+   "duration": 1.25,
+   "loop": true,
+   "events": []
+  },
+  "Run": {
+   "duration": 0.625,
+   "loop": true,
+   "events": []
+  },
+  "Fire": {
+   "duration": 0.4167,
+   "loop": false,
+   "events": [
+    {
+     "event": "trigger_break_shot",
+     "time": 0.05,
+     "frame24": 1,
+     "note": "trigger moves 0.042-0.083 s: play gunshot at 0.05"
+    },
+    {
+     "event": "slide_back_start",
+     "time": 0.042,
+     "frame24": 1,
+     "note": ""
+    },
+    {
+     "event": "slide_full_back",
+     "time": 0.167,
+     "frame24": 4,
+     "note": "33.6 mm back"
+    },
+    {
+     "event": "slide_home",
+     "time": 0.292,
+     "frame24": 7,
+     "note": "slide fully forward again"
+    }
+   ],
+   "note": "Includes a large arm/muzzle kick. For ADS use Fire_SlideOnly layered on Idle plus procedural recoil."
+  },
+  "Fire_SlideOnly": {
+   "duration": 0.4167,
+   "loop": false,
+   "events": [
+    {
+     "event": "slide_back_start",
+     "time": 0.042,
+     "frame24": 1,
+     "note": ""
+    },
+    {
+     "event": "slide_full_back",
+     "time": 0.167,
+     "frame24": 4,
+     "note": "33.6 mm"
+    },
+    {
+     "event": "slide_home",
+     "time": 0.292,
+     "frame24": 7,
+     "note": ""
+    }
+   ],
+   "note": "Added in this build: only Slidder_919, Weapon_Trigger_921, Barrel_920 tracks of Fire. Layer on top of Idle/Walk (no shared tracks)."
+  },
+  "Reload": {
+   "duration": 3.125,
+   "loop": false,
+   "events": [
+    {
+     "event": "mag_release",
+     "time": 0.375,
+     "frame24": 9,
+     "note": "mag starts leaving the well (15 mm)"
+    },
+    {
+     "event": "mag_out",
+     "time": 0.417,
+     "frame24": 10,
+     "note": "mag clear of the grip (>50 mm): mag-out sound ~0.38-0.42"
+    },
+    {
+     "event": "mag_lowest",
+     "time": 1.125,
+     "frame24": 27,
+     "note": "mag 250 mm out, held"
+    },
+    {
+     "event": "mag_insert_start",
+     "time": 1.208,
+     "frame24": 29,
+     "note": "mag heads back up"
+    },
+    {
+     "event": "mag_in",
+     "time": 1.5,
+     "frame24": 36,
+     "note": "mag seated (12 mm at 1.458, 0 at 1.500): mag-in click at ~1.47"
+    }
+   ],
+   "note": "Tactical reload, slide never moves. The same Magazine_924 bone goes out and back in (Magazine_2_926 stays parked ~0.67 m away the whole time)."
+  },
+  "Reload_Empty": {
+   "duration": 3.9167,
+   "loop": false,
+   "events": [
+    {
+     "event": "slide_locked_back",
+     "time": 0.0,
+     "frame24": 0,
+     "note": "clip starts with slide locked back 26.3 mm"
+    },
+    {
+     "event": "mag_release",
+     "time": 0.375,
+     "frame24": 9,
+     "note": ""
+    },
+    {
+     "event": "mag_out",
+     "time": 0.417,
+     "frame24": 10,
+     "note": "mag-out sound"
+    },
+    {
+     "event": "mag_insert_start",
+     "time": 1.208,
+     "frame24": 29,
+     "note": ""
+    },
+    {
+     "event": "mag_in",
+     "time": 1.5,
+     "frame24": 36,
+     "note": "mag seated: mag-in click ~1.47"
+    },
+    {
+     "event": "slide_release_pull",
+     "time": 2.75,
+     "frame24": 66,
+     "note": "slide pulled to 30 mm (2.75-2.833)"
+    },
+    {
+     "event": "slide_release",
+     "time": 2.875,
+     "frame24": 69,
+     "note": "slide slams forward 2.833-2.917: slide-release sound at ~2.86"
+    }
+   ],
+   "note": "Bullet_923 is moved away (top round hidden) in this clip. When the last round is fired, hold the slide back by posing Slidder_919 at the Reload_Empty t=0 value until the reload starts."
+  },
+  "Inspect": {
+   "duration": 5.2083,
+   "loop": false,
+   "events": [
+    {
+     "event": "mag_check_out_start",
+     "time": 0.542,
+     "frame24": 13,
+     "note": "mag pulled for a check"
+    },
+    {
+     "event": "mag_check_max",
+     "time": 1.083,
+     "frame24": 26,
+     "note": "~165 mm out"
+    },
+    {
+     "event": "mag_check_in_start",
+     "time": 2.083,
+     "frame24": 50,
+     "note": ""
+    },
+    {
+     "event": "mag_check_in",
+     "time": 2.292,
+     "frame24": 55,
+     "note": "seated: mag-in click"
+    },
+    {
+     "event": "press_check_back",
+     "time": 3.167,
+     "frame24": 76,
+     "note": "slide 18.9 mm back 3.167-3.292"
+    },
+    {
+     "event": "press_check_forward",
+     "time": 4.083,
+     "frame24": 98,
+     "note": "slide forward 4.0-4.083"
+    }
+   ]
+  },
+  "Unequip": {
+   "duration": 0.8333,
+   "loop": false,
+   "events": []
+  }
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "_note": "Voice lines recorded by the user (Cantonese), radio/mask effect applied. Segments mapped in script order; first segment of the take treated as a preamble.",
+ "lines": [
+  {
+   "id": "spot_1",
+   "group": "spot",
+   "speaker": "enemy",
+   "file": "yue_01",
+   "zh": "喺嗰度!",
+   "en": "Over there!"
+  },
+  {
+   "id": "spot_2",
+   "group": "spot",
+   "speaker": "enemy",
+   "file": "yue_02",
+   "zh": "搵到你喇!",
+   "en": "Found you!"
+  },
+  {
+   "id": "spot_3",
+   "group": "spot",
+   "speaker": "enemy",
+   "file": "yue_03",
+   "zh": "Hello? 匿乜嘢呀!",
+   "en": "Hello? Quit hiding!"
+  },
+  {
+   "id": "spot_4",
+   "group": "spot",
+   "speaker": "enemy",
+   "file": "yue_04",
+   "zh": "睇你走去邊!",
+   "en": "Where you gonna run?"
+  },
+  {
+   "id": "hit_5",
+   "group": "hit",
+   "speaker": "enemy",
+   "file": "yue_05",
+   "zh": "頂!",
+   "en": "Damn!"
+  },
+  {
+   "id": "hit_6",
+   "group": "hit",
+   "speaker": "enemy",
+   "file": "yue_06",
+   "zh": "中咗槍!",
+   "en": "I'm hit!"
+  },
+  {
+   "id": "hit_7",
+   "group": "hit",
+   "speaker": "enemy",
+   "file": "yue_07",
+   "zh": "好痛呀!",
+   "en": "That hurts!"
+  },
+  {
+   "id": "reload_8",
+   "group": "reload",
+   "speaker": "enemy",
+   "file": "yue_08",
+   "zh": "換彈!",
+   "en": "Reloading!"
+  },
+  {
+   "id": "reload_9",
+   "group": "reload",
+   "speaker": "enemy",
+   "file": "yue_09",
+   "zh": "等陣先!",
+   "en": "Hold on!"
+  },
+  {
+   "id": "cover_10",
+   "group": "cover",
+   "speaker": "enemy",
+   "file": "yue_10",
+   "zh": "Reloading, 掩護!",
+   "en": "Reloading, cover me!"
+  },
+  {
+   "id": "kill_11",
+   "group": "kill",
+   "speaker": "enemy",
+   "file": "yue_11",
+   "zh": "搞掂!",
+   "en": "Done!"
+  },
+  {
+   "id": "kill_12",
+   "group": "kill",
+   "speaker": "enemy",
+   "file": "yue_12",
+   "zh": "仲想玩?",
+   "en": "Want some more?"
+  },
+  {
+   "id": "kill_13",
+   "group": "kill",
+   "speaker": "enemy",
+   "file": "yue_13",
+   "zh": "呢度係我地盤!",
+   "en": "This is my turf!"
+  },
+  {
+   "id": "kill_14",
+   "group": "kill",
+   "speaker": "enemy",
+   "file": "yue_14",
+   "zh": "Bye bye 喇!",
+   "en": "Bye bye!"
+  },
+  {
+   "id": "start_15",
+   "group": "start",
+   "speaker": "enemy",
+   "file": "yue_15",
+   "zh": "夠膽就嚟!",
+   "en": "Come if you dare!"
+  },
+  {
+   "id": "back_16",
+   "group": "back",
+   "speaker": "enemy",
+   "file": "yue_16",
+   "zh": "今次唔會咁易!",
+   "en": "Won't be so easy this time!"
+  },
+  {
+   "id": "back_17",
+   "group": "back",
+   "speaker": "enemy",
+   "file": "yue_17",
+   "zh": "再嚟過!",
+   "en": "Again!"
+  },
+  {
+   "id": "spot_18",
+   "group": "spot",
+   "speaker": "enemy",
+   "file": "yue_18",
+   "zh": "你走唔甩㗎!",
+   "en": "You can't get away!"
+  },
+  {
+   "id": "start_rec",
+   "group": "start",
+   "speaker": "enemy",
+   "file": "yue_15",
+   "zh": "夠膽就嚟!",
+   "en": "Come if you dare!"
+  }
+ ]
+}

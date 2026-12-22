@@ -1,0 +1,92 @@
+{
+ "ground": {
+  "road": {
+   "map": "tex/asphalt_02_Diffuse.jpg",
+   "normal": "tex/asphalt_02_nor_gl.jpg",
+   "tile": 3.2,
+   "color": "#5a5652"
+  },
+  "pave": {
+   "map": "tex/concrete_pavers_02_Diffuse.jpg",
+   "normal": "tex/concrete_pavers_02_nor_gl.jpg",
+   "tile": 1.6,
+   "color": "#8a8580"
+  },
+  "kerb": {
+   "map": "tex/concrete_wall_008_Diffuse.jpg",
+   "normal": "tex/concrete_wall_008_nor_gl.jpg",
+   "tile": 1.0,
+   "color": "#a09a92"
+  }
+ },
+ "manholes": [
+  [
+   1.6,
+   -18.0
+  ],
+  [
+   -1.4,
+   -40.5
+  ],
+  [
+   2.2,
+   -51.0
+  ],
+  [
+   -2.0,
+   -9.5
+  ],
+  [
+   2.6,
+   -30.5
+  ]
+ ],
+ "market": {
+  "stalls": [
+   {
+    "pos": [
+     -4.6,
+     -58.4
+    ],
+    "rotY": 0
+   },
+   {
+    "pos": [
+     -1.2,
+     -58.7
+    ],
+    "rotY": 0
+   },
+   {
+    "pos": [
+     2.3,
+     -58.4
+    ],
+    "rotY": 0
+   },
+   {
+    "pos": [
+     5.2,
+     -58.6
+    ],
+    "rotY": 0
+   },
+   {
+    "pos": [
+     -5.9,
+     -53.6
+    ],
+    "rotY": 90
+   },
+   {
+    "pos": [
+     6.0,
+     -55.0
+    ],
+    "rotY": -90
+   }
+  ],
+  "tarp": "tex/corrugated_iron_Diffuse.jpg",
+  "shutter": "tex/painted_metal_shutter_Diffuse.jpg"
+ }
+}
